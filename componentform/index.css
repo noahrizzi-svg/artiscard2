@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #b0b3b3; 
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  animation: cambiaColore 10s infinite alternate;
+    
+   
+}
+
+ @keyframes cambiaColore {
+      0% {
+        background-color: #1b8786;
+      }
+      25% {
+        background-color: #453b6d;
+      }
+      50% {
+        background-color: #6b327f;
+      }
+      75% {
+        background-color: #902d64;
+      }
+      100% {
+        background-color: #7f3261;
+      }
+    }
+
+
+#video-sfondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 1;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.riga {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  width: 100%;
+}
+
+.Card {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 300px;
+  border-radius: 16px;
+  padding: 20px;
+  background-color: transparent;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  transition: flex 1.0s ease;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  color: #f3efef;
+}
+
+.Card:hover {
+  flex: 3.0 1 0;
+}
+
+.Card > p {
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contenuto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+img {
+  width: 100%;
+  max-width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.Card:hover img {
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.info {
+  opacity: 0;
+  max-width: 0;
+  overflow: hidden;
+  transition: opacity 0.3s ease, max-width 0.4s ease;
+}
+
+.Card:hover .info {
+  opacity: 1;
+  max-width: 250px;
+}
+
+.info p {
+  width: 220px;
+  text-align: left;
+  margin: 0;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:transparent;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 10px 20px;
+  flex-wrap: nowrap;
+  gap: 20px;
+  width: 100%;
+  
+}
+
+.piu:hover {
+  background-color: transparent;
+  border-radius: 8px;
+  padding: 8px 12px;
+  transition: max-width 0.4s ease;
+}
+
+.user-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  object-fit: cover;
+  align-items: center;
+  padding-right: 10px 40px;
+}
+
+button {
+  background-color: transparent;
+  color: #ffffff;
+  border: none;
+  width: 100%;
+  height: auto;
+  padding: 14px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: rgba(255, 255, 255, 0.632);
+  transform: scale(1.03);
+}
+
+.user-name {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-left: 10px;
+}
